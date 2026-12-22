@@ -11,6 +11,13 @@ This workspace is being used to assess CodeZero (Code0).
 
 ## Current status
 
-The GitHub repository is empty and contains no source commits or branches. User-submitted CodeZero UI results are still required before real product-experience findings or usage examples can be written.
+The repository now contains a documentation-only Code0 product assessment:
+
+- [Repository exploration](docs/exploration.md)
+- [Product experience report](docs/report.md)
+- [PRD](docs/PRD.md)
+- [Previous notes](docs/code0-exploration.md)
+
+The exploration repository does not contain application source code. Live Code0 UI behavior, source trace findings, tests and screenshots remain blocked or unverified.
 
 No source code was changed.

@@ -10,7 +10,7 @@ Code0 is positioned as a repository-scoped engineering workspace that combines r
 
 ## Directly verified
 
-- The public fork `https://github.com/drup04/frigga-labs-project` loads and is empty.
+- The public fork `https://github.com/drup04/frigga-labs-project` loads and contains the documentation commit.
 - The public Code0 repository is documentation/listing material and explicitly says the extension source is not public.
 - The installed package manifest declares Graph, Git Tree, Functions, Tasks, Chat, repository graph, add/reindex/remove repository, indexing status, update, and sign-in commands.
 - The public package readme describes Files, Session Usage, Plans and Tasks, Graph, Functions, Git Tree, PR Reviewer, memory, skills, and agent modes.
